@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.memory-card {
+  width: 100px;
+  height: 110px;
+  background: #292952;
+  border: 2px solid #454575;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.memory-card:hover {
+  transform: translateY(-5px);
+  border-color: #b84de0;
+}
