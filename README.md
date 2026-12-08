@@ -29,9 +29,21 @@ npm run dev
 
 ## 📸 Screenshots
 
-![Welcome](./src/screenshots/welcome.png)
-![Easy Level](./src/screenshots/easy-level.png)
-![Medium Level](./src/screenshots/medium-level.png)
-![Hard Level](./src/screenshots/hard-level.png)
-![Game Completed](./src/screenshots/game-completed.png)
+### Welcome Page
+<img src="./src/screenshots/welcome.png" alt="Welcome" width="600" height="350">
 
+
+### Easy Level 
+<img src="./src/screenshots/easy-level.png" alt="Easy Level" width="600" height="350">
+
+
+### Medium Level
+<img src="./src/screenshots/medium-level.png" alt="Medium Level" width="600" height="350">
+
+
+### Hard Level
+<img src="./src/screenshots/hard-level.png" alt="Hard Level" width="600" height="350">
+
+
+### Game Complete
+<img src="./src/screenshots/game-completed.png" alt="Game Completed" width="600" height="350">
